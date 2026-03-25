@@ -7,7 +7,7 @@ function calcular() {
     const valorTaxa = promocao * (taxaPorcentagem / 100);
     const lucroBruto = (preco - desconto) - valorTaxa;
 
-    const lucroArredondado = Math.floor(lucroBruto);
+    const lucroArredondado = Math.ceil(lucroBruto);
 
     if (lucroArredondado < 50){
     document.getElementById('out-taxa').innerText = "R$" + valorTaxa.toFixed(2);
