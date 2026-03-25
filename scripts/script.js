@@ -1,7 +1,7 @@
 function calcular() {
     const preco = parseFloat(document.getElementById('preco').value);
     const taxaPorcentagem = parseFloat(document.getElementById('taxa').value);
-    const desconto = parseFloat(document.getElementById('desconto').value);
+    const desconto = parseFloat(document.getElementById('desconto').value) || 0;
 
     const promocao = preco - desconto
     const valorTaxa = promocao * (taxaPorcentagem / 100);
