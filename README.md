@@ -24,8 +24,6 @@ Promoção = Preço - Desconto.
 
 Taxa = Promoção × (Porcentagem / 100).
 
-<<<<<<< HEAD
 Lucro = Promoção - Taxa.
-=======
+
 Lucro = Promoção - Taxa.
->>>>>>> 2d3d388922589aae45d152fd6c955668b6c89ecf
